@@ -5,11 +5,11 @@
    - Startet die App auch ohne Internet (Seiten und Programmdateien aus dem Zwischenspeicher).
    - Anfragen an den Hub (andere Adresse) werden NICHT abgefangen und nie zwischengespeichert.
    - Eine neue Version wartet, bis die App sie mit „Jetzt aktualisieren“ aktiviert. */
-const VERSION = '53d22bd00fd2';
+const VERSION = '93898b43ef4f';
 const PRAEFIX = 'ma.gymtracker.';
 const CACHE = PRAEFIX + VERSION;
 /** Alle Dateien dieser Version; der Build trägt sie ein. So startet die App schon nach dem ersten Besuch offline. */
-const DATEIEN = ["./","./assets/index-Ct4JBKZT.css","./assets/index-PksxpqMy.js","./assets/jsQR-BcWpu2vM.js","./assets/saira-latin-ext-wdth-normal-3Ba4ICIc.woff2","./assets/saira-latin-wdth-normal-X2eA-qfZ.woff2","./icon-180.png","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest"];
+const DATEIEN = ["./","./assets/index-CyLGgx9G.css","./assets/index-DU_cIRhT.js","./assets/jsQR-BthPOhYV.js","./assets/saira-latin-ext-wdth-normal-3Ba4ICIc.woff2","./assets/saira-latin-wdth-normal-X2eA-qfZ.woff2","./icon-180.png","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(DATEIEN)));
