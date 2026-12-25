@@ -1,0 +1,16 @@
+{
+  "name": "ScanFlow · Meine Apps",
+  "short_name": "ScanFlow",
+  "description": "Dokumente scannen, automatisch einsortieren und in Google Drive wiederfinden",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#22272e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

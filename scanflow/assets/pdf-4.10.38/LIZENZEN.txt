@@ -1,0 +1,6 @@
+PDF-Anzeige und Textentnahme in ScanFlow
+
+pdf.mjs, pdf.worker.mjs
+  pdf.js (pdfjs-dist 4.10.38, legacy/build), https://github.com/mozilla/pdf.js
+  Copyright Mozilla Foundation, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+  Unveraendert uebernommen, nur umbenannt; Verweis auf die Quellzuordnung entfernt.

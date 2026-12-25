@@ -1,0 +1,13 @@
+Texterkennung in ScanFlow
+
+kern.js, kern.wasm
+  tesseract.js-core 6.1.2 (tesseract-core-simd-lstm), https://github.com/naptha/tesseract.js-core
+  Tesseract OCR, https://github.com/tesseract-ocr/tesseract
+  Leptonica, http://www.leptonica.org (BSD 2-Clause)
+  Lizenz: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+  Unveraendert uebernommen, nur umbenannt.
+
+deutsch.gz
+  @tesseract.js-data/deu 1.0.0 (4.0.0_best_int), https://github.com/naptha/tessdata
+  Sprachdaten von Tesseract OCR, Apache License 2.0; Paket unter MIT-Lizenz.
+  Unveraendert uebernommen, nur umbenannt.
